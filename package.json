@@ -1,0 +1,17 @@
+{
+  "name": "linkedin-job-scrapping",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Playwright starter for capturing LinkedIn job HTML.",
+  "scripts": {
+    "start": "node src/open-linkedin.js",
+    "capture": "node src/capture.js",
+    "convert": "node src/convert-jobs.js",
+    "shortlist": "node src/shortlist.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "playwright": "^1.65.2"
+  }
+}
